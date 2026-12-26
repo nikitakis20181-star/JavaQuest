@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">JavaQuest</string>
+    <string name="title_activity_main">JavaQuest</string>
+    <string name="package_name">ru.javaquest.app</string>
+    <string name="custom_url_scheme">ru.javaquest.app</string>
+</resources>
